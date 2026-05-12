@@ -1,0 +1,19 @@
+{
+  "project": "MySecureApp",
+  "version": "1.0.0",
+  "active_keys": [
+    {
+      "key_hash": "ef92b778ba7157296a9c0dcb2230237577282b7946b978a3c89659b81045e0d4",
+      "note": "هذا هو الـ Hash للمفتاح: Admin-2025"
+    },
+    {
+      "key_hash": "e1106037e9652c7ef0395a1262d499279768a8f1589f89c09c9d64380b06b9b1",
+      "note": "هذا هو الـ Hash للمفتاح: User-Free-99"
+    },
+    {
+      "key_hash": "633c7f96b26d302a249339e9e1c390a3c2006760d62c9c74239f993d037c5417",
+      "note": "هذا هو الـ Hash للمفتاح: Guest-Pass-55"
+    }
+  ],
+  "status": "active"
+}
